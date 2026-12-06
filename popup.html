@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TabFreezer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>TabFreezer</h1>
+
+      <div class="setting">
+        <label for="enabled">Enable TabFreezer</label>
+        <input type="checkbox" id="enabled" />
+      </div>
+
+      <div class="setting">
+        <label for="inactiveMinutes">Inactive time (minutes)</label>
+        <input
+          type="number"
+          id="inactiveMinutes"
+          min="1"
+          max="1440"
+          value="2"
+        />
+      </div>
+
+      <button id="saveButton">Save settings</button>
+      <p id="statusMessage" class="status-message"></p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
