@@ -16,7 +16,7 @@ A lightweight Chrome extension that automatically discards inactive tabs to help
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/TabFreezer.git
+   https://github.com/Pham2uanghuy/tabfreezer
    ```
 
 2. Open Chrome and navigate to `chrome://extensions/`.
